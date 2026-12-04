@@ -22,7 +22,7 @@ brew install --cask telungit/tap/digger
 brew upgrade --cask --greedy telungit/tap/digger
 ```
 
-也可以在 Digger 菜单选择“检查更新…”，确认后下载安装并重新启动。更新会等待正在进行的文件任务完成。
+也可以在 Digger 应用菜单选择「检查更新…」。从 0.1.18 起，右键单击菜单栏的 Digger 图标也可检查更新。确认后下载安装并重新启动。更新会等待正在进行的文件任务完成。
 
 ## 首次使用
 
